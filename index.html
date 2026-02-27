@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Halaman Awal - Ulang Tahun Alzena</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #f8cdda, #eeb9d0, #d6bde8);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow-x: hidden;
+            position: relative;
+        }
+
+        /* Efek Bunga Jatuh */
+        .bunga-jatuh {
+            position: absolute;
+            top: -50px;
+            width: 25px;
+            opacity: 0.8;
+            animation: jatuhBunga linear infinite;
+            z-index: 0;
+        }
+        .bunga-jatuh1 { left: 5%; animation-duration: 12s; }
+        .bunga-jatuh2 { left: 15%; animation-duration: 15s; animation-delay: 2s; }
+        .bunga-jatuh3 { left: 25%; animation-duration: 10s; animation-delay: 1s; }
+        .bunga-jatuh4 { left: 40%; animation-duration: 13s; animation-delay: 3s; }
+        .bunga-jatuh5 { left: 55%; animation-duration: 11s; }
+        .bunga-jatuh6 { left: 70%; animation-duration: 14s; animation-delay: 2s; }
+        .bunga-jatuh7 { left: 80%; animation-duration: 9s; animation-delay: 1s; }
+        .bunga-jatuh8 { left: 90%; animation-duration: 16s; animation-delay: 4s; }
+
+        @keyframes jatuhBunga {
+            0% { transform: translateY(0) rotate(0deg); }
+            100% { transform: translateY(100vh) rotate(360deg); }
+        }
+
+        /* Kotak Utama */
+        .box-utama {
+            background: rgba(255, 255, 255, 0.95);
+            padding: 50px 40px;
+            border-radius: 25px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+            text-align: center;
+            position: relative;
+            z-index: 10;
+            max-width: 500px;
+            width: 90%;
+        }
+
+        /* Judul & Subjudul */
+        .judul-awal {
+            font-size: 2.8rem;
+            color: #c24994;
+            margin-bottom: 20px;
+            font-weight: 700;
+        }
+        .sub-judul-awal {
+            font-size: 1.3rem;
+            color: #8a4a8f;
+            margin-bottom: 40px;
+            line-height: 1.6;
+        }
+
+        /* Tombol */
+        .tombol-ke-web {
+            padding: 15px 40px;
+            background-color: #c24994;
+            color: white;
+            border: none;
+            border-radius: 30px;
+            font-size: 1.2rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            display: inline-block;
+            box-shadow: 0 5px 15px rgba(194, 73, 148, 0.3);
+        }
+        .tombol-ke-web:hover {
+            background-color: #a53d7f;
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(194, 73, 148, 0.4);
+        }
+
+        /* Responsif */
+        @media screen and (max-width: 576px) {
+            .judul-awal {
+                font-size: 2rem;
+            }
+            .sub-judul-awal {
+                font-size: 1.1rem;
+            }
+            .tombol-ke-web {
+                padding: 12px 30px;
+                font-size: 1.1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Efek Bunga Jatuh -->
+    <img src="IMG-20260227-WA0000.jpg" alt="Bunga Jatuh" class="bunga-jatuh bunga-jatuh1">
+    <img src="IMG-20260227-WA0000.jpg" alt="Bunga Jatuh" class="bunga-jatuh bunga-jatuh2">
+    <img src="IMG-20260227-WA0000.jpg" alt="Bunga Jatuh" class="bunga-jatuh bunga-jatuh3">
+    <img src="IMG-20260227-WA0000.jpg" alt="Bunga Jatuh" class="bunga-jatuh bunga-jatuh4">
+    <img src="IMG-20260227-WA0000.jpg" alt="Bunga Jatuh" class="bunga-jatuh bunga-jatuh5">
+    <img src="IMG-20260227-WA0000.jpg" alt="Bunga Jatuh" class="bunga-jatuh bunga-jatuh6">
+    <img src="IMG-20260227-WA0000.jpg" alt="Bunga Jatuh" class="bunga-jatuh bunga-jatuh7">
+    <img src="IMG-20260227-WA0000.jpg" alt="Bunga Jatuh" class="bunga-jatuh bunga-jatuh8">
+
+    <!-- Kotak Utama -->
+    <div class="box-utama">
+        <h1 class="judul-awal">HALO, ALZENA!</h1>
+        <p class="sub-judul-awal">Ada kejutan spesial buat kamu di hari ulang tahunmu yang ke-13. Klik tombol di bawah ini untuk melihatnya ya!</p>
+        <!-- Ganti LINK_WEB_KAMU dengan alamat web halaman ulang tahun yang sudah dibuat sebelumnya -->
+        <a href="http://localhost:8158/ultah.html" class="tombol-ke-web">PENCET AKU !</a>
+    </div>
+</body>
+</html>
